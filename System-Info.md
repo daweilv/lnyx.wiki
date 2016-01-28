@@ -1,7 +1,7 @@
 ### Basic Feature
 * Support multiple account
 * login & registor
-* welcome, category, article
+* welcome, category, article, about me
 * admin login, user management, system config
 
 ### Front end UI for reference 
