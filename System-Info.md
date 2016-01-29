@@ -18,3 +18,5 @@
 _MongoDB session store for connect/express built by MongoDB_
 * [connect-mongo](https://www.npmjs.com/package/connect-mongo)
 _MongoDB session store for Express and Connect_
+* [mongodb](https://www.npmjs.com/package/mongodb)
+_MongoDB legacy driver emulation layer on top of mongodb-core_
